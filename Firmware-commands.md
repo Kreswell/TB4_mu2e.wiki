@@ -1,5 +1,5 @@
 
-## Firmware commands for unpowered ethernet port
+## Firmware commands for USB and unpowered ethernet port
 
 Normally 192.168.10.10 port 5000 on the test stand.
 
@@ -115,3 +115,7 @@ Trig Setup
 
 </pre>
 
+
+## Commands for the PoE ethernet port (should connect to readout controller)
+
+?
