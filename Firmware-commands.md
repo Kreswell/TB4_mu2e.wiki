@@ -1,7 +1,12 @@
 
 ## Firmware commands for USB and unpowered ethernet port
 
-Normally 192.168.10.10 port 5000 on the test stand.
+Normally accessed as 172.16.10.10 port 5000 (5001, 5002) on the test stand.
+
+This is for
+Firmware Ver 3.08,
+Compile Date Jul 14 2017.
+(As obtained from the ID command.)
 
 <pre>
 >h1
